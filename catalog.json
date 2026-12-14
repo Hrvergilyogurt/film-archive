@@ -531,6 +531,2154 @@
           "content": "《特写》在 2012 年与 2022 年英国《视与听》（Sight & Sound）十年一次的全球影评人投票中均位列影史前二十名左右，马丁·斯科塞斯、昆汀·塔伦蒂诺、维尔纳·赫尔佐格与南尼·莫雷蒂均曾公开推崇该片对电影艺术与人类尊严的深刻洞察。"
         }
       ]
+    },
+    {
+      "id": "kokurojo-2026",
+      "title": "黑牢城",
+      "original_title": "黒牢城 / The Samurai and the Prisoner",
+      "year": 2026,
+      "country": "日本",
+      "region": "东亚 / 日本",
+      "director": "黑泽清（Kiyoshi Kurosawa）",
+      "runtime": "147 分钟",
+      "era_tag": "1578 日本战国 · 历史推理",
+      "handbook_type": "观影伴读手册（边看边查）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 47,
+      "word_count": 34761,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "7.6",
+        "imdb": "7.3"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/22.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/黑牢城_观影伴读手册.pdf",
+      "pdf_slug": "kokurojo-2026-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_22.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "1578 年荒木村重叛离织田信长、困守有冈城，以囚犯黑田官兵卫破解城内连环密案的历史推理。",
+      "summary": "2026 年戛纳首映、黑泽清执导的历史推理长片，改编自米泽穗信直木奖获奖小说《黑牢城》。伴读手册涵盖 1578 年战国天下格局、有冈城历史地理、按四季划分的 29 场观影进度对照、原作与改编差异及城破后的真实历史结局。",
+      "cast": [
+        "本木雅弘（饰 荒木村重）",
+        "菅田将晖（饰 黑田官兵卫）",
+        "吉高由里子（饰 千代保）"
+      ],
+      "tags": [
+        "日本战国",
+        "织田信长",
+        "历史推理",
+        "黑泽清",
+        "米泽穗信"
+      ],
+      "highlights": [
+        "详述 1578 年织田信长包围网、石山本愿寺与荒木村重反叛的真实战国格局",
+        "按“序—冬—春—夏—秋—终”拆分 29 场观影进度对照，同步标注史实与推理线索",
+        "系统对比米泽穗信直木奖原作与黑泽清电影版的叙事取舍及有冈城破后的惨烈结局"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "原作与改编",
+          "title": "直木奖历史推理名作，黑泽清罕见执导古装时代剧",
+          "content": "原著《黑牢城》由米泽穗信于 2021 年出版，囊括直木奖与多项推理榜首；以现代恐怖与心理惊悚闻名的黑泽清亲自编导，用冷峻的封闭空间调度重构战国围城下的猜忌与孤立。"
+        },
+        {
+          "category": "历史地理",
+          "title": "有冈城（今兵库县伊丹市）与黑田官兵卫土牢史实",
+          "content": "天正六年（1578），摄津国主荒木村重据守有冈城反叛织田信长，前来劝降的羽柴秀吉军师黑田官兵卫被关入狭小土牢长达一年，获救后落下腿疾，成为日本战国史著名典故。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "第一章 前因：1578年的天下",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 历史地理：有冈城在哪里",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 经过：有冈城的十三个月",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 观影进度对照：29场",
+          "spoiler": true
+        },
+        {
+          "title": "第五章 米泽穗信的《黑牢城》与电影改编",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 后果：七松、六条河原与茶人道薰",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录 对照表、术语、延伸与来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "dune-trilogy-2021-2026",
+      "title": "沙丘三部曲（2021–2026）",
+      "original_title": "Dune: Parts One to Three",
+      "year": 2026,
+      "country": "美国 / 加拿大",
+      "region": "北美 / 美国",
+      "director": "丹尼斯·维伦纽瓦（Denis Villeneuve）",
+      "runtime": "三部曲合编（155' + 166' + 151'）",
+      "era_tag": "太空歌剧 · 政治与宗教寓言",
+      "handbook_type": "三部曲合编观影伴读手册",
+      "has_spoiler_layers": true,
+      "pdf_pages": 47,
+      "word_count": 28740,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.1",
+        "imdb": "8.3"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/14.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/沙丘_三部曲_观影伴读手册.pdf",
+      "pdf_slug": "dune-trilogy-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_14.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "横跨《沙丘》一、二、三部，解析厄拉科斯香料政治、姐妹会育种阴谋与救世主神话的解构。",
+      "summary": "涵盖维伦纽瓦《沙丘》（2021）、《沙丘 2》（2024）与《沙丘 3》（2026，《沙丘救世主》改编）三部曲的合编伴读手册，梳理前两部剧情回顾、宇宙政治与各派势力架构、原著对照与圣战后果。",
+      "cast": [
+        "提莫西·查拉梅（饰 保罗·厄崔迪）",
+        "赞达亚（饰 契妮）",
+        "丽贝卡·弗格森（饰 杰西卡夫人）",
+        "哈维尔·巴登（饰 斯第尔格）"
+      ],
+      "tags": [
+        "科幻史诗",
+        "维伦纽瓦",
+        "弗兰克·赫伯特",
+        "政治寓言",
+        "三部曲"
+      ],
+      "highlights": [
+        "完整回顾《沙丘》与《沙丘 2》关键脉络，直连 2026 年终章《沙丘 3》的帝国权谋与反救世主主题",
+        "清晰拆解宇航公会、比·吉斯特姐妹会、厄崔迪/哈克南家族与弗雷曼人的权力三角"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "原著主题",
+          "title": "赫伯特的反救世主警示：救世主神话的代价",
+          "content": "弗兰克·赫伯特创作《沙丘救世主》（即第三部蓝本）正是为了打破读者对“英雄王子”的浪漫幻想，揭示魅力型领袖与宗教狂热结合后不可控的宇宙圣战悲剧。"
+        },
+        {
+          "category": "制作美学",
+          "title": "约旦瓦迪拉姆与阿布扎比实景拍摄，拒绝绿幕塑料感",
+          "content": "维伦纽瓦与摄影师格雷格·弗莱瑟坚持在真实沙漠实拍，并由汉斯·季默专为厄拉科斯设计非传统乐器声景，确立了 2020 年代科幻大片的实体质感标杆。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "第一章 前两部回顾",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 世界观与各派势力",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 政治与历史的隐喻",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 电影与原著的区别",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 改编史与幕后",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 《沙丘3》前瞻",
+          "spoiler": false
+        },
+        {
+          "title": "附录",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "possible-love-2026",
+      "title": "可能的爱",
+      "original_title": "가능한 사랑 / Possible Love",
+      "year": 2026,
+      "country": "韩国",
+      "region": "东亚 / 韩国",
+      "director": "李沧东（Lee Chang-dong）",
+      "runtime": "Netflix 出品长片",
+      "era_tag": "当代韩国 · 劳动史与社会伦理",
+      "handbook_type": "观影伴读手册（看完对照）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 50,
+      "word_count": 35294,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "7.9",
+        "imdb": "7.4"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/06.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/可能的爱_观影伴读手册.pdf",
+      "pdf_slug": "possible-love-2026-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_06.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "李沧东时隔八年回归长片，以韩国“整理解雇”史与双龙汽车事件为现实底色的社会伦理凝视。",
+      "summary": "2026 年李沧东执导、与吴贞美联合编剧的韩国剧情片伴读手册。系统梳理 1997—1998 韩国外汇危机后的“整理解雇”制度史、双龙汽车劳工抗争与《黄色信封法》脉络，并附观影进度对照、人物档案与影评争议。",
+      "cast": [
+        "李沧东导演作品",
+        "吴贞美联合编剧"
+      ],
+      "tags": [
+        "李沧东",
+        "韩国当代史",
+        "整理解雇",
+        "双龙汽车",
+        "社会写实"
+      ],
+      "highlights": [
+        "完整梳理 1998 年社会协约、非正规职扩张、双龙汽车事件至《黄色信封法》的韩国二十年劳动史",
+        "与《薄荷糖》及《李沧东：政治与人文专题手册》互文对照，呈现李沧东跨越三十年的社会关切"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "现实原型",
+          "title": "从 1998 年外汇危机到双龙汽车高空静坐",
+          "content": "1998 年韩国在 IMF 援助条件下引入“整理解雇”条款，2009 年双龙汽车大规模裁员引发长达 77 天的厂区占领与随后持续十余年的高空铁塔抗争，成为理解本片底层情绪的关键坐标。"
+        },
+        {
+          "category": "创作脉络",
+          "title": "李沧东与吴贞美继《燃烧》后的再度合作",
+          "content": "继 2018 年《燃烧》后，李沧东再次携手编剧吴贞美，将镜头从青年阶层焦虑转向中老年劳动者家庭在结构性裁员后的伦理困境。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "“整理解雇”是怎么来的",
+          "spoiler": false
+        },
+        {
+          "title": "双龙汽车事件：影片的现实原型",
+          "spoiler": false
+        },
+        {
+          "title": "高空与街头：地图、图表与年表",
+          "spoiler": false
+        },
+        {
+          "title": "观影进度对照（按剧情顺序）",
+          "spoiler": true
+        },
+        {
+          "title": "人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "李沧东：从小说家到《可能的爱》",
+          "spoiler": false
+        },
+        {
+          "title": "争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "simulation-1941-2025",
+      "title": "模拟：开战前夜（增订八版）",
+      "original_title": "シミュレーション～昭和16年夏の敗戦～",
+      "year": 2025,
+      "country": "日本",
+      "region": "东亚 / 日本",
+      "director": "石井裕也（Yuya Ishii）",
+      "runtime": "NHK 电视剧（2025）/ 电影版（2026）",
+      "era_tag": "1941 太平洋战争前夜 · 政治推演",
+      "handbook_type": "增订八版超全伴读手册（293 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 293,
+      "word_count": 245247,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.3",
+        "imdb": "7.6"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/13.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/模拟_开战前夜_观影伴读手册_增订八版.pdf",
+      "pdf_slug": "simulation-1941-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_13.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "1941 年夏日本“总力战研究所”模拟内阁推演得出“对美必败”结论，却为何仍滑向珍珠港？",
+      "summary": "293 页、逾 24.5 万字的增订八版深度伴读手册，基于石井裕也编导、猪濑直树原案的 NHK 剧集与 2026 电影版，详尽考据九一八至南进政策、总力战研究所模拟推演、日美国力账本、观影进度对照与人物档案。",
+      "cast": [
+        "石井裕也（导演/编剧）",
+        "猪濑直树（原案《昭和16年夏之败战》）"
+      ],
+      "tags": [
+        "太平洋战争",
+        "总力战研究所",
+        "二战日本史",
+        "政治推演",
+        "增订八版"
+      ],
+      "highlights": [
+        "全库篇幅最宏大单册（293 页 / 24.5 万字），逐层拆解 1941 年日本精英官僚为何明知必败却无法刹车",
+        "包含完整的九一八至南进前因、日美国力与石油运输账本、逐场进度对照及战后历史争议"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "真实历史原型",
+          "title": "1941 年 8 月总力战研究所的“机密必败报告”",
+          "content": "1941 年春日本政府抽调三十余名三十岁左右的陆海军、大藏省、外务省与商界精英组成“模拟内阁”，经两个月兵棋推演后在东条英机面前汇报“日美开战必败”，但报告随即被列为机密封存，四个月后日本仍偷袭珍珠港。"
+        },
+        {
+          "category": "影视版本",
+          "title": "从猪濑直树纪实名著到 NHK 剧集与 2026 影院版",
+          "content": "原案《昭和16年夏之败战》（1983）是日本战后政治史反思的经典纪实作品；石井裕也于 2025 年拍成 NHK 电视剧并于 2026 年推出电影版，引发日本社会对组织盲从与决策失灵的广泛讨论。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "前因：从“九一八”到“南进”",
+          "spoiler": false
+        },
+        {
+          "title": "地理与国力：一笔算得清的账",
+          "spoiler": false
+        },
+        {
+          "title": "总力战研究所与“模拟内阁”",
+          "spoiler": false
+        },
+        {
+          "title": "1941年：从报告会到开战",
+          "spoiler": false
+        },
+        {
+          "title": "观影进度对照（按剧情顺序）",
+          "spoiler": true
+        },
+        {
+          "title": "人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "结局：模拟与现实",
+          "spoiler": true
+        },
+        {
+          "title": "争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "岔路与假如：还能不打这一仗吗",
+          "spoiler": false
+        },
+        {
+          "title": "人与体制：谁在决定，怎样决定",
+          "spoiler": false
+        },
+        {
+          "title": "外交的算盘与战后的回响",
+          "spoiler": false
+        },
+        {
+          "title": "错误、反思与责任：从九一八到战败之后",
+          "spoiler": false
+        },
+        {
+          "title": "两张桌子：美日的开战准备与战争推演",
+          "spoiler": false
+        },
+        {
+          "title": "放在今天：俄乌、台海与日本的教训",
+          "spoiler": false
+        },
+        {
+          "title": "道歉、赔偿与靖国：观影后的几个追问",
+          "spoiler": false
+        },
+        {
+          "title": "附录",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ghoul-s-2019",
+      "title": "东京喰种 S",
+      "original_title": "東京喰種 トーキョーグール【S】",
+      "year": 2019,
+      "country": "日本",
+      "region": "东亚 / 日本",
+      "director": "川崎拓也 / 平牧和彦",
+      "runtime": "101 分钟",
+      "era_tag": "日本漫改 · 暗黑奇幻",
+      "handbook_type": "观影伴读手册（含第一部回顾与 33 场对照）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 64,
+      "word_count": 45681,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "6.1",
+        "imdb": "5.9"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/01.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/东京喰种_观影伴读手册 (1).pdf",
+      "pdf_slug": "tokyo-ghoul-s-2019-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_01.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "涵盖世界观速查、第一部回顾、33 场逐场对照以及真人电影与石田翠原作漫画/动画的改编差异。",
+      "summary": "2019 年松竹发行的真人漫改续作《东京喰种 S》伴读手册。包含五分钟世界观、2017 年第一部回顾、33 场“片中/原作/看点”逐场对照、电影/原作/动画三方差异及原作 30 卷后续结局梳理。",
+      "cast": [
+        "洼田正孝（饰 金木研）",
+        "山本舞香（饰 雾岛董香）",
+        "松田翔太（饰 月山习）"
+      ],
+      "tags": [
+        "日本漫改",
+        "石田翠",
+        "逐场对照",
+        "暗黑奇幻",
+        "原作对比"
+      ],
+      "highlights": [
+        "33 场逐场进度对照，逐一标注真人电影、石田翠原作漫画与动画版的差异",
+        "补全真人电影止步于原作第 5 卷之后的完整世界观与大结局脉络"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "选角花絮",
+          "title": "松田翔太饰演“美食家”月山习成为全片亮点",
+          "content": "续作聚焦原作人气极高的“月山习篇”，松田翔太以略带神经质与舞台感的表演高度还原了角色气质；女主角雾岛董香则因前作演员清水富美加退圈改由山本舞香接演。"
+        },
+        {
+          "category": "改编跨度",
+          "title": "两部真人电影仅涵盖原作第一部前 5 卷",
+          "content": "石田翠原作《东京喰种》与《东京喰种:re》合计 30 卷，真人两部曲将叙事集中在金木研初入安定区至月山习餐厅事件，手册后半专门补齐了原作后续主线。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "第一章 五分钟世界观",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 第一部回顾：《东京喰种》（2017）",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 关于《东京喰种S》",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 《S》观影进度对照：33场",
+          "spoiler": true
+        },
+        {
+          "title": "第五章 电影、原作、动画对照",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 原作全剧情：从安定区到“龙”",
+          "spoiler": true
+        },
+        {
+          "title": "第八章 动画四季：哪里和原作不一样",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 东京的“区”与拍摄地",
+          "spoiler": false
+        },
+        {
+          "title": "第十章 禁播、译名与“1000−7”",
+          "spoiler": false
+        },
+        {
+          "title": "第十一章 争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录 术语、对照表、延伸与来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "incendies-2010",
+      "title": "焦土之城",
+      "original_title": "Incendies",
+      "year": 2010,
+      "country": "加拿大 / 法国",
+      "region": "北美 / 加拿大",
+      "director": "丹尼斯·维伦纽瓦（Denis Villeneuve）",
+      "runtime": "131 分钟",
+      "era_tag": "1975–1990 黎巴嫩内战 · 现代悲剧",
+      "handbook_type": "观影伴读手册（看完再读）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 89,
+      "word_count": 62858,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.7",
+        "imdb": "8.3"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/16.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/焦土之城_观影伴读手册.pdf",
+      "pdf_slug": "incendies-2010-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_16.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "以黎巴嫩十五年内战为历史原型，结合索福克勒斯《俄狄浦斯王》悲剧骨架的震慑之作。",
+      "summary": "丹尼斯·维伦纽瓦跻身国际名导行列的代表作伴读手册。系统解析黎巴嫩地理、十八个教派的宗派政治、1975—1990 年内战史实、大巴屠杀与希亚姆监狱原型、逐场对照及希腊悲剧结构。",
+      "cast": [
+        "卢布娜·阿扎巴尔（饰 娜瓦尔）",
+        "梅丽莎·德索尔莫-普兰（饰 珍妮）",
+        "马克西姆·戈代特（饰 西蒙）"
+      ],
+      "tags": [
+        "黎巴嫩内战",
+        "维伦纽瓦",
+        "希腊悲剧",
+        "中东现代史",
+        "宗派冲突"
+      ],
+      "highlights": [
+        "厘清黎巴嫩 18 个教派的权力分配、1975 年艾因鲁马内大巴屠杀与以色列占领南部等真实历史原型",
+        "深入剖析瓦基迪·穆阿瓦德舞台剧原著与希腊悲剧“1+1=1”数学隐喻的叙事结构"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "真实原型",
+          "title": "娜瓦尔刺杀与监禁经历折射南黎巴嫩“希亚姆监狱”史实",
+          "content": "虽然影片刻意隐去国名，但片中“唱歌的女人”原型来自黎巴嫩女抵抗者苏哈·贝沙拉（Soha Bechara），她因刺杀南黎巴嫩军司令被关押在臭名昭著的希亚姆监狱长达十年。"
+        },
+        {
+          "category": "取景与声画",
+          "title": "约旦实景替代黎巴嫩，Radiohead 开场配乐奠定冷峻基调",
+          "content": "因安全与预算考量，影片中东戏份在约旦拍摄；开场理发镜头配以 Radiohead 的《You and Whose Army?》，以极强的现代疏离感切入中东暴力循环。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "创作背景：从一出戏到一部电影",
+          "spoiler": false
+        },
+        {
+          "title": "地理：东地中海的狭长山国",
+          "spoiler": false
+        },
+        {
+          "title": "宗教与民族：十八个教派的国家",
+          "spoiler": false
+        },
+        {
+          "title": "内战之前：从奥斯曼帝国到1975年",
+          "spoiler": false
+        },
+        {
+          "title": "内战十五年（1975—1990）",
+          "spoiler": false
+        },
+        {
+          "title": "观影进度对照（按影片顺序）",
+          "spoiler": true
+        },
+        {
+          "title": "人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "悲剧的骨架：神话、数学与音乐",
+          "spoiler": false
+        },
+        {
+          "title": "战后与今天",
+          "spoiler": false
+        },
+        {
+          "title": "争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "ming-dynasty-1566-2007",
+      "title": "大明王朝 1566：嘉靖与海瑞",
+      "original_title": "大明王朝1566（46集历史剧）",
+      "year": 2007,
+      "country": "中国",
+      "region": "东亚 / 中国",
+      "director": "张黎（导演）/ 刘和平（编剧）",
+      "runtime": "46 集（约 2070 分钟）",
+      "era_tag": "1561–1566 明代嘉靖 · 政治史剧",
+      "handbook_type": "46 集超全观剧伴读手册（177 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 177,
+      "word_count": 130912,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "9.8",
+        "imdb": "8.9"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/09.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/大明王朝1566_观剧伴读手册.pdf",
+      "pdf_slug": "ming-dynasty-1566-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_09.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "涵盖明朝政治速成、北京与浙江地理、十门学科 68 个理论工具箱及 46 集逐集史实对照。",
+      "summary": "177 页、逾 13 万字的《大明王朝 1566》深度观剧伴读手册，包含明代内阁/司礼监/财政制度速成、改稻为桑与毁堤淹田史实辨析、十门社会科学理论工具箱（68 条目）及全部 46 集逐集对照。",
+      "cast": [
+        "陈宝国（饰 嘉靖帝）",
+        "黄志忠（饰 海瑞）",
+        "王庆祥（饰 胡宗宪）",
+        "倪大红（饰 严嵩）",
+        "张志坚（饰 严世蕃）",
+        "王劲松（饰 杨金水）"
+      ],
+      "tags": [
+        "明代政治史",
+        "嘉靖与海瑞",
+        "刘和平",
+        "张黎",
+        "46集逐集对照"
+      ],
+      "highlights": [
+        "内置“十门学科理论工具箱”（政治学、财政学、组织行为学等 68 个通俗条目），边看剧边拆解权力运作",
+        "完整 46 集逐集对照与史实辨析：厘清“改稻为桑”虚构设定与嘉靖朝真实财政、倭患、海瑞上疏史实"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "播出与口碑反转",
+          "title": "2007 年首播收视惨淡，十年后跃居豆瓣国产剧榜首",
+          "content": "该剧 2007 年在湖南卫视首播时因台词信息密度极高、缺乏通俗爽点，收视率一度低迷；但 2017 年网络重映后凭精妙的财政与政治结构剖析封神，豆瓣长期稳居 9.7–9.8 分。"
+        },
+        {
+          "category": "史实与虚构边界",
+          "title": "“改稻为桑”与“沈一石”为艺术浓缩，严党倒台与海瑞疏均属实",
+          "content": "编剧刘和平将明代中后期真实的丝绸外贸、江南土地兼并与东南抗倭财政压力浓缩为“改稻为桑”一条主线，使观众直观理解皇权、清流、严党与宦官之间的财政博弈。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "卷 一开播之前",
+          "spoiler": false
+        },
+        {
+          "title": "第一章 这部剧",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 明朝政治速成",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 地图：北京、浙江与大明",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 理论工具箱：十门学科看大明",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 明代政治史速览",
+          "spoiler": false
+        },
+        {
+          "title": "卷 二逐集对照",
+          "spoiler": true
+        },
+        {
+          "title": "第七章 改稻为桑（第1—6集）",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 淳安的粮与人（第7—16集）",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 浙江大案（第17—30集）",
+          "spoiler": false
+        },
+        {
+          "title": "第十章 倒严（第31—36集）",
+          "spoiler": false
+        },
+        {
+          "title": "第十一章 海瑞上疏（第37—46集）",
+          "spoiler": false
+        },
+        {
+          "title": "卷 三剧与现实",
+          "spoiler": false
+        },
+        {
+          "title": "第十二章 史实与虚构",
+          "spoiler": false
+        },
+        {
+          "title": "第十三章 海瑞在二十世纪",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "the-company-2007",
+      "title": "冷战疑云",
+      "original_title": "The Company（6集迷你剧）",
+      "year": 2007,
+      "country": "美国",
+      "region": "北美 / 美国",
+      "director": "米凯尔·所罗门（导演）/ 雷德利·斯科特（监制）",
+      "runtime": "6 集（约 286 分钟）",
+      "era_tag": "1950–1991 冷战 · CIA 与克格勃情报史",
+      "handbook_type": "6 集观剧伴读手册（102 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 102,
+      "word_count": 68729,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.4",
+        "imdb": "7.8"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/05.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/冷战疑云_观剧伴读手册.pdf",
+      "pdf_slug": "the-company-2007-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_05.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "横跨 1950 年代柏林谍战、1956 匈牙利事件、猪湾入侵至 1991 苏联解体的 CIA 四十年史。",
+      "summary": "102 页观剧伴读手册，据罗伯特·利特尔名著《公司：中情局小说》及 2007 年 TNT 迷你剧编写，逐集梳理美苏冷战情报史、柏林地道战、匈牙利十月事件、猪湾危机、安格尔顿“抓内鬼”与金·菲尔比原型。",
+      "cast": [
+        "克里斯·奥唐纳（饰 杰克·麦考利夫）",
+        "阿尔弗雷德·莫里纳（饰 哈维·托里蒂）",
+        "迈克尔·基顿（饰 詹姆斯·安格尔顿）"
+      ],
+      "tags": [
+        "冷战史",
+        "中情局CIA",
+        "情报战",
+        "迷你剧",
+        "苏联解体"
+      ],
+      "highlights": [
+        "完整还原中情局反情报主管詹姆斯·安格尔顿（迈克尔·基顿饰）长达二十年的“内鬼偏执”真实历史",
+        "串起 1956 匈牙利起义、1961 猪湾登陆、阿富汗战争与 1991 八一九政变等冷战关键节点"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "原著与史实",
+          "title": "冷战间谍小说宗师利特尔的集大成之作",
+          "content": "原著《公司》长达近九百页，将真实历史人物（安格尔顿、金·菲尔比、艾伦·杜勒斯）与虚构的耶鲁三兄弟交织，呈现冷战双方情报人员在理想主义与冷酷现实间的异化。"
+        },
+        {
+          "category": "历史人物原型",
+          "title": "真实历史上的“大巫师”哈维与“老狐狸”安格尔顿",
+          "content": "阿尔弗雷德·莫里纳饰演的柏林站长原型是中情局传奇特工威廉·哈维（柏林隧道行动策划者），迈克尔·基顿饰演的则是真实执掌反情报部二十年的詹姆斯·安格尔顿。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "卷一 开看之前",
+          "spoiler": false
+        },
+        {
+          "title": "第一章 这部剧",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 冷战速成",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 情报世界速成",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 地图与现场",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 理论工具箱",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 冷战史速览：1945—1991",
+          "spoiler": false
+        },
+        {
+          "title": "卷二 边看边查",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 第一夜：柏林的鼹鼠",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 第二夜：布达佩斯与猪湾",
+          "spoiler": false
+        },
+        {
+          "title": "第十章 第三夜：萨沙是谁",
+          "spoiler": false
+        },
+        {
+          "title": "卷三 看完再读",
+          "spoiler": false
+        },
+        {
+          "title": "第十一章 剧里剧外",
+          "spoiler": false
+        },
+        {
+          "title": "第十二章 冷战中的中国",
+          "spoiler": false
+        },
+        {
+          "title": "第十三章 剧终之后",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "no-country-for-old-men-2007",
+      "title": "老无所依",
+      "original_title": "No Country for Old Men",
+      "year": 2007,
+      "country": "美国",
+      "region": "北美 / 美国",
+      "director": "乔尔·科恩 / 伊桑·科恩",
+      "runtime": "122 分钟",
+      "era_tag": "1980 美墨边境 · 新西部惊悚",
+      "handbook_type": "剧情细节与艺术分析手册（59 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 59,
+      "word_count": 37019,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.4",
+        "imdb": "8.2"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/18.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/老无所依_剧情与艺术手册.pdf",
+      "pdf_slug": "no-country-for-old-men-2007-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_18.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "几乎零配乐的冷峻声画与反高潮叙事：拆解科恩兄弟如何改编科马克·麦卡锡原著与西部神话终结。",
+      "summary": "59 页剧情与艺术分析手册，详述第 80 届奥斯卡最佳影片《老无所依》的 1980 年得州边境背景、全片几乎无配乐的声景设计、罗杰·狄金斯摄影调度、安东·齐格的命运隐喻及麦卡锡原著对照。",
+      "cast": [
+        "汤米·李·琼斯（饰 贝尔警长）",
+        "哈维尔·巴登（饰 安东·齐格）",
+        "乔什·布洛林（饰 卢埃林·莫斯）"
+      ],
+      "tags": [
+        "科恩兄弟",
+        "科马克·麦卡锡",
+        "奥斯卡最佳影片",
+        "新西部片",
+        "声画分析"
+      ],
+      "highlights": [
+        "深度解析“主角画外死亡”与“结尾老警长两个梦”这两处影史最著名的反类型叙事设计",
+        "逐项拆解罗杰·狄金斯的极简布光与卡特·伯维尔“仅约 16 分钟极微弱配乐”的声景压迫感"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "声音设计",
+          "title": "全片几乎没有传统配乐，用风声、脚步与蜂鸣器制造窒息感",
+          "content": "作曲家卡特·伯维尔原本写了配乐，但科恩兄弟决定几乎全部弃用，仅保留微不可闻的低频氛围音，让汽车引擎、硬币旋转声与气动屠牛枪声成为驱动紧张感的核心乐器。"
+        },
+        {
+          "category": "片名出处",
+          "title": "取自叶芝诗作《驶向拜占庭》首句",
+          "content": "原著与片名均出自爱尔兰诗人叶芝 1928 年名诗《驶向拜占庭》第一句 “That is no country for old men”，指向旧日西部道德秩序在无序暴力面前的彻底失效。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "卷一 背景",
+          "spoiler": false
+        },
+        {
+          "title": "第一章 这部电影",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 1980年的西得州",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 人物、演员与口音",
+          "spoiler": false
+        },
+        {
+          "title": "卷二 剧情细节",
+          "spoiler": true
+        },
+        {
+          "title": "第四章 逐场细节",
+          "spoiler": true
+        },
+        {
+          "title": "卷三 问题与分析",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 你可能会有的问题",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 艺术分析",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 原著与中文版",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 对照、影响与中国视角",
+          "spoiler": false
+        },
+        {
+          "title": "附录",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "wind-that-shakes-the-barley-2006",
+      "title": "风吹麦浪",
+      "original_title": "The Wind That Shakes the Barley",
+      "year": 2006,
+      "country": "爱尔兰 / 英国 / 德意西合拍",
+      "region": "欧洲 / 英国",
+      "director": "肯·洛奇（Ken Loach）",
+      "runtime": "127 分钟",
+      "era_tag": "1920–1923 爱尔兰独立战争与内战",
+      "handbook_type": "延伸读本：爱尔兰与北爱尔兰（101 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 101,
+      "word_count": 78858,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.2",
+        "imdb": "7.5"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/20.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/风吹麦浪_延伸读本_爱尔兰与北爱尔兰.pdf",
+      "pdf_slug": "wind-that-shakes-the-barley-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_20.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "2006 年戛纳金棕榈奖得主深度历史读本：从 1920 年爱尔兰游击战、英爱条约分裂到百年北爱问题。",
+      "summary": "101 页、逾 7.8 万字的深度历史延伸读本，以肯·洛奇金棕榈名作《风吹麦浪》为入口，系统梳理爱尔兰殖民史、复活节起义、黑棕部队镇压、1921 年《英爱条约》引发的兄弟反目内战，直至当代北爱尔兰问题。",
+      "cast": [
+        "基里安·墨菲（饰 达米安）",
+        "帕德莱克·德兰尼（饰 泰迪）",
+        "利亚姆·坎宁安（饰 丹）"
+      ],
+      "tags": [
+        "爱尔兰独立战争",
+        "北爱尔兰问题",
+        "肯·洛奇",
+        "戛纳金棕榈",
+        "历史读本"
+      ],
+      "highlights": [
+        "完整打通从 1916 复活节起义、1921《英爱条约》内战到 20 世纪后期北爱“麻烦时期”的百年脉络",
+        "深度解析影片中两兄弟因“妥协自治领 vs. 彻底共和独立”决裂背后的真实历史派系（迈克尔·柯林斯 vs. 德瓦莱拉）"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "拍摄手法",
+          "title": "肯·洛奇招牌“顺拍与保密剧本”激发现场真实反应",
+          "content": "肯·洛奇严格按剧情时间顺序在爱尔兰科克郡实拍，并经常不提前告诉演员下一场戏的冲突细节（甚至在审讯戏中让演员不知情地面对突发状况），以捕捉最本真的情绪震动。"
+        },
+        {
+          "category": "公映争议",
+          "title": "2006 年夺得金棕榈，在英国保守派媒体引发激烈争论",
+          "content": "影片直面英国“黑棕部队”（Black and Tans）在爱尔兰的残酷镇压，在英国右翼报刊遭到抨击，却在爱尔兰创下本土独立电影票房纪录。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "第一章 八百年：从1169年到1914年",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 地理：一个岛，两个政治实体",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 1916—1923：从起义到内战",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 电影与历史：逐场对照",
+          "spoiler": true
+        },
+        {
+          "title": "第五章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 两个爱尔兰：1923—1968",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 北爱问题：1968—1998",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 和平之后：1998—2026",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录 数字、术语、延伸观看与来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "the-west-wing-1999",
+      "title": "白宫风云",
+      "original_title": "The West Wing（7季154集）",
+      "year": 1999,
+      "country": "美国",
+      "region": "北美 / 美国",
+      "director": "艾伦·索金（创剧）/ 托马斯·施拉姆",
+      "runtime": "7 季 154 集",
+      "era_tag": "1999–2006 美国宪政与白宫政治",
+      "handbook_type": "7 季超全观剧伴读手册（207 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 207,
+      "word_count": 154812,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "9.3",
+        "imdb": "8.9"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/17.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/白宫风云_观剧伴读手册.pdf",
+      "pdf_slug": "the-west-wing-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_17.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "207 页政治学观剧工具书：涵盖美国政治速成、多学科理论工具箱及 2026 年美国政治对照。",
+      "summary": "207 页、15.4 万字的《白宫风云》全景伴读手册。包含美国三权分立与白宫幕僚架构速成、政治学/法学/经济学理论工具箱、逐季关键议题对照，以及第十六章专门将剧中理想主义与 2026 年 11 月的现实美国政治进行对照。",
+      "cast": [
+        "马丁·辛（饰 巴特勒总统）",
+        "约翰·斯宾塞（饰 里奥）",
+        "艾莉森·珍妮（饰 C.J.）",
+        "布拉德利·惠特福德（饰 乔什）",
+        "理查德·希夫（饰 托比）"
+      ],
+      "tags": [
+        "美国政治",
+        "艾伦·索金",
+        "政治学工具箱",
+        "美剧经典",
+        "宪政制度"
+      ],
+      "highlights": [
+        "系统讲解美国国会立法、冗长辩论（Filibuster）、最高法院大法官提名与总统初选的真实运行机制",
+        "特设“2026 年 11 月美国政治与剧中情节对照”专章，检验索金式自由派政治想象在二十年后的变迁"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "标志性调度",
+          "title": "“边走边说”（Walk and Talk）长镜头重塑美剧节奏",
+          "content": "导演托马斯·施拉姆与编剧艾伦·索金联手打造了白宫西翼走廊里的高速“边走边说”斯坦尼康长镜头，配合机锋密集的台词，赋予枯燥的政策辩论以极强的戏剧推进力。"
+        },
+        {
+          "category": "专业顾问团队",
+          "title": "跨党派前白宫幕僚亲自把关政策细节",
+          "content": "剧组长期聘请克林顿前新闻秘书迪·迪·迈尔斯、里根前演讲稿撰写人佩吉·努南及多位白宫资深顾问参与编剧室讨论，确保大量宪政流程与危机推演高度贴合华盛顿实务。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "卷 一 开播前读",
+          "spoiler": false
+        },
+        {
+          "title": "第一章 这部剧是什么",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 美国政治速成",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 白宫与华盛顿",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 人物档案（开场版）",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 理论工具箱：十门学科",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 美国政治史速览",
+          "spoiler": false
+        },
+        {
+          "title": "卷 二 逐集对照",
+          "spoiler": true
+        },
+        {
+          "title": "第七章 第一季（1999—2000）",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 第二季（2000—2001）",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 第三季（2001—2002）",
+          "spoiler": false
+        },
+        {
+          "title": "第十章 第四季（2002—2003）",
+          "spoiler": false
+        },
+        {
+          "title": "第十一章 第五季（2003—2004）",
+          "spoiler": false
+        },
+        {
+          "title": "第十二章 第六季（2004—2005）",
+          "spoiler": false
+        },
+        {
+          "title": "第十三章 第七季（2005—2006）",
+          "spoiler": false
+        },
+        {
+          "title": "卷 三 看完再读",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "peppermint-candy-1999",
+      "title": "薄荷糖",
+      "original_title": "박하사탕 / Peppermint Candy",
+      "year": 1999,
+      "country": "韩国",
+      "region": "东亚 / 韩国",
+      "director": "李沧东（Lee Chang-dong）",
+      "runtime": "129 分钟",
+      "era_tag": "1979–1999 韩国现代史 · 倒叙史诗",
+      "handbook_type": "观影伴读手册（七章倒叙全解）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 66,
+      "word_count": 39747,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.5",
+        "imdb": "7.7"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/19.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/薄荷糖_观影伴读手册.pdf",
+      "pdf_slug": "peppermint-candy-1999-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_19.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "一列倒退的火车穿越韩国二十年：从 1999 外汇危机、1987 拷问室回到 1980 光州与 1979 初恋。",
+      "summary": "66 页《薄荷糖》伴读手册，紧扣影片七章倒叙结构，完整还原 1979—1999 年韩国九老工业区、光州事件、军政警务拷问室、经济繁荣与 1997 亚洲金融危机，附主创与实景拍摄地考据。",
+      "cast": [
+        "薛景求（饰 金永浩）",
+        "文素利（饰 尹顺林）",
+        "金汝珍（饰 洪子）"
+      ],
+      "tags": [
+        "李沧东",
+        "光州事件",
+        "韩国现代史",
+        "倒叙结构",
+        "亚洲金融危机"
+      ],
+      "highlights": [
+        "按 1999 → 1979 七个倒叙章节逐段对应韩国二十年政治与经济剧变，揭示个人堕落与历史暴力的共振",
+        "与《可能的爱》及延伸阅读《李沧东：政治与人文专题手册》构成完整的李沧东研究档案"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "标志性镜头",
+          "title": "倒放行驶的铁轨镜头与“我要回去”的呐喊",
+          "content": "影片每个章节之间均以一列倒行的火车镜头串联时间回溯，开场薛景求站在铁轨上迎向列车高喊“我要回去”成为韩国影史最具辨识度的银幕瞬间之一。"
+        },
+        {
+          "category": "演员突破",
+          "title": "薛景求凭本片一举成名，文素利银幕首秀",
+          "content": "当时名不见经传的话剧演员薛景求在片中精准演出了主角跨越二十年的肉体与神态腐化，横扫大钟奖与青龙奖新人奖；文素利亦由此开启与李沧东的长期合作。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "二十年的底色：1979—1999年的韩国",
+          "spoiler": false
+        },
+        {
+          "title": "历史地理",
+          "spoiler": false
+        },
+        {
+          "title": "年表 1979—1999",
+          "spoiler": false
+        },
+        {
+          "title": "观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "戏外：从开拍到四分之一世纪",
+          "spoiler": false
+        },
+        {
+          "title": "电影之后：光州与南营洞的二十五年",
+          "spoiler": false
+        },
+        {
+          "title": "争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "数字各说并列",
+          "spoiler": false
+        },
+        {
+          "title": "术语",
+          "spoiler": false
+        },
+        {
+          "title": "延伸观看与阅读",
+          "spoiler": false
+        },
+        {
+          "title": "主要参考来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "burnt-by-the-sun-1994",
+      "title": "烈日灼身（修订版）",
+      "original_title": "Утомлённые солнцем / Burnt by the Sun",
+      "year": 1994,
+      "country": "俄罗斯 / 法国",
+      "region": "欧洲 / 德俄",
+      "director": "尼基塔·米哈尔科夫（Nikita Mikhalkov）",
+      "runtime": "135 分钟",
+      "era_tag": "1936 苏联大清洗前夜 · 历史悲剧",
+      "handbook_type": "观影伴读手册修订版（73 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 73,
+      "word_count": 50260,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.7",
+        "imdb": "7.9"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/15.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/烈日灼身_观影伴读手册_修订版.pdf",
+      "pdf_slug": "burnt-by-the-sun-1994-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_15.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "1936 年盛夏田园别墅里的一天：在契诃夫式明媚光影下逼近斯大林大清洗的寒流。",
+      "summary": "73 页修订版伴读手册，解析第 67 届奥斯卡最佳外语片与戛纳评审团大奖得主《烈日灼身》，涵盖 1936 年苏联大清洗前夜历史背景、红军英雄科托夫与内务人民委员部（NKVD）特工米佳的宿怨、以及苏联与当代俄罗斯的历史反思。",
+      "cast": [
+        "尼基塔·米哈尔科夫（饰 科托夫师长）",
+        "奥列格·缅希科夫（饰 米佳）",
+        "娜佳·米哈尔科娃（饰 娜佳）"
+      ],
+      "tags": [
+        "苏联大清洗",
+        "奥斯卡最佳外语片",
+        "戛纳评委会大奖",
+        "米哈尔科夫",
+        "历史反思"
+      ],
+      "highlights": [
+        "深入剖析影片如何用盛夏阳光、球状闪电与契诃夫式乡村日常反衬 1936 年极权恐怖的骤然降临",
+        "专门梳理苏联解体前后及当代俄罗斯对大清洗历史记忆的复杂变迁"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "真实父女出演",
+          "title": "米哈尔科夫自导自演，6 岁亲生女儿娜佳出演片中女儿",
+          "content": "导演米哈尔科夫亲自饰演被清洗的红军师长科托夫，其年仅 6 岁的女儿娜佳本色出演片中的小女儿，父女之间天然流露的温情使结尾的生离死别极具杀伤力。"
+        },
+        {
+          "category": "音乐隐喻",
+          "title": "片名取自 1937 年风靡苏联的波兰探戈舞曲",
+          "content": "贯穿全片的探戈曲《烈日灼身》（Утомлённые солнцем）正是 1930 年代末莫斯科舞厅最流行的旋律，欢快怀旧的曲调与大清洗的现实形成尖锐反讽。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "卷一 进场前读",
+          "spoiler": false
+        },
+        {
+          "title": "第一章 这部电影",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 苏联速成：1917—1936",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 1936年夏天：这一天在历史上的位置",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 契卡与侨民：秘密警察的世界",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 地图与现场",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "卷二 边看边查",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "卷三 看完再读",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 片尾字幕背后：大清洗1936—1938",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 1994年拍1936年：电影、导演与争议",
+          "spoiler": false
+        },
+        {
+          "title": "第十章 中国视角",
+          "spoiler": false
+        },
+        {
+          "title": "附录A 术语对照",
+          "spoiler": false
+        },
+        {
+          "title": "附录B 延伸观看与阅读",
+          "spoiler": false
+        },
+        {
+          "title": "附录C 主要参考来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "orlando-1992",
+      "title": "奥兰多（配图版）",
+      "original_title": "Orlando",
+      "year": 1992,
+      "country": "英国 / 俄 / 意 / 法 / 荷合拍",
+      "region": "欧洲 / 英国",
+      "director": "萨莉·波特（Sally Potter）",
+      "runtime": "93 分钟",
+      "era_tag": "1600–1992 跨越四百年 · 文学改编",
+      "handbook_type": "零基础文学与历史配图伴读手册（69 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 69,
+      "word_count": 38591,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.3",
+        "imdb": "7.1"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/11.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/奥兰多_观影伴读手册_配图版.pdf",
+      "pdf_slug": "orlando-1992-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_11.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "改编自弗吉尼亚·伍尔夫奇书：一个不老贵族跨越四百年与性别边界的英国文明巡礼。",
+      "summary": "69 页配图版伴读手册，为零基础观众拆解萨莉·波特 1992 年名作《奥兰多》与弗吉尼亚·伍尔夫 1928 年原著，逐段解读伊丽莎白一世时代、1607 年泰晤士河大冰冻、君士坦丁堡、维多利亚时代与现代女性主义视点。",
+      "cast": [
+        "蒂尔达·斯文顿（饰 奥兰多）",
+        "比利·赞恩（饰 谢尔默丁）",
+        "昆汀·克里斯普（饰 伊丽莎白一世）"
+      ],
+      "tags": [
+        "伍尔夫原著",
+        "蒂尔达·斯文顿",
+        "英国文化史",
+        "女性主义",
+        "视觉美学"
+      ],
+      "highlights": [
+        "系统讲解片中七个历史章回（死亡、爱、诗歌、政治、社会、性、诞生）对应的英国社会史与文学典故",
+        "解析蒂尔达·斯文顿屡次打破“第四面墙”直视镜头的反讽表演与奥斯卡提名服装美术"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "跨性别选角",
+          "title": "83 岁同性恋作家昆汀·克里斯普反串伊丽莎白一世",
+          "content": "导演萨莉·波特刻意邀请英国传奇酷儿作家昆汀·克里斯普反串老年伊丽莎白一世，与雌雄莫辨的蒂尔达·斯文顿形成呼应，直接将性别流动主题融入选角本身。"
+        },
+        {
+          "category": "原著原型",
+          "title": "伍尔夫写给恋人维塔·萨克维尔-韦斯特的“最长情书”",
+          "content": "原著 1928 年出版，原型正是贵族女作家维塔·萨克维尔-韦斯特（因女性身份无法继承家族诺尔庄园），伍尔夫借奥兰多跨越性别的奇幻人生为其写下文学补偿。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "卷一 进场前读",
+          "spoiler": false
+        },
+        {
+          "title": "第一章 这部电影",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 文学零基础：伍尔夫、意识流与《奥兰多》",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 历史零基础：英国四百年",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 地图",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "卷二 边看边查",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "卷三 看完再读",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 小说与电影",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 性别、身份与财产：几种读法",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 《奥兰多》与《千年女优》",
+          "spoiler": false
+        },
+        {
+          "title": "第十章 中国视角",
+          "spoiler": false
+        },
+        {
+          "title": "附录A 术语对照",
+          "spoiler": false
+        },
+        {
+          "title": "附录B 延伸观看与阅读",
+          "spoiler": false
+        },
+        {
+          "title": "附录C 主要参考来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "back-to-the-future-trilogy-1985",
+      "title": "回到未来三部曲（1985–1990）",
+      "original_title": "Back to the Future Trilogy",
+      "year": 1985,
+      "country": "美国",
+      "region": "北美 / 美国",
+      "director": "罗伯特·泽米吉斯（导演）/ 史蒂文·斯皮尔伯格（监制）",
+      "runtime": "三部曲（116' + 108' + 118'）",
+      "era_tag": "1885–2015 美国流行文化与科幻经典",
+      "handbook_type": "三部曲完整伴读手册（120 页 + 第一部 65 页单册）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 120,
+      "word_count": 94863,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.8",
+        "imdb": "8.5"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/08.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/回到未来三部曲_观影伴读手册.pdf",
+      "pdf_slug": "back-to-the-future-trilogy-handbook.pdf",
+      "extra_pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/回到未来_观影伴读手册.pdf",
+      "extra_pdf_slug": "back-to-the-future-1-handbook.pdf",
+      "extra_pdf_label": "第一部单册 PDF（65 页）",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_08.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "穿梭 1955、1985、2015 与 1885：拆解艾森豪威尔时代、里根时代、摇滚诞生与时间悖论结构。",
+      "summary": "120 页三部曲完整伴读手册（同步附带 65 页第一部单册 PDF），全面解析 1955 年美国原子时代/种族隔离/摇滚前夜、1985 年里根消费社会、2015 未来预言、1885 西部铁路史，以及三部曲严丝合缝的回环结构与逐场对照。",
+      "cast": [
+        "迈克尔·J·福克斯（饰 马蒂·麦克弗莱）",
+        "克里斯托弗·洛伊德（饰 布朗博士）",
+        "莉·汤普森（饰 洛琳）"
+      ],
+      "tags": [
+        "科幻经典",
+        "美国流行文化史",
+        "时间旅行",
+        "三部曲",
+        "泽米吉斯"
+      ],
+      "highlights": [
+        "同时收录三部曲 120 页合编本与 65 页第一部单册 PDF，涵盖“片中/史实/看点”三栏逐场对照",
+        "深入挖掘喜剧外表下的美国社会史：1955 年种族隔离与查克·贝里摇滚乐、冷战核焦虑与西部开发史"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "惊险换角",
+          "title": "开机五周后紧急换角，迈克尔·J·福克斯昼夜连轴赶拍",
+          "content": "原定男主角埃里克·斯托尔茨表演过于严肃沉重，拍摄五周后被剧组忍痛撤换；迈克尔·J·福克斯接棒后白天拍情景喜剧《家庭纽带》、晚上拍《回到未来》，每天仅睡数小时却成就影史经典。"
+        },
+        {
+          "category": "剧本奇迹",
+          "title": "曾被好莱坞各大片厂拒绝逾 40 次",
+          "content": "迪士尼嫌“母亲爱上穿越儿子”太有争议，其他片厂嫌不够色情搞笑，剧本被拒超过 40 次；直到斯皮尔伯格的安培林娱乐出手担保，才最终成为 1985 年全球票房冠军。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "第一章 四个年代：1885、1955、1985、2015",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 历史地理：希尔谷在哪里",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 时间线：1885—2026",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 第一部（1985）观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "第五章 第二部（1989）观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "第六章 第三部（1990）观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "第七章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第八章 上映之后：四十年",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录 数字、术语、延伸与来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "danton-1983",
+      "title": "丹东",
+      "original_title": "Danton",
+      "year": 1983,
+      "country": "法国 / 波兰",
+      "region": "欧洲 / 法国",
+      "director": "安杰伊·瓦伊达（Andrzej Wajda）",
+      "runtime": "136 分钟",
+      "era_tag": "1794 法国大革命 · 雅各宾恐怖统治",
+      "handbook_type": "观影伴读·图文版（75 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 75,
+      "word_count": 46672,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.4",
+        "imdb": "7.5"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/02.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/丹东（1983）观影伴读·图文版.pdf",
+      "pdf_slug": "danton-1983-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_02.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "1794 年春巴黎的生死辩论：丹东与罗伯斯庇尔的政治决裂，以及波兰名导瓦伊达的冷战隐喻。",
+      "summary": "75 页图文伴读手册，全景拆解 1794 年法国大革命恐怖统治高峰期丹东受审与处决的前因后果、六段逐场历史对照、核心革命人物档案、电影与真实史实的出入，以及瓦伊达在波兰戒严令背景下的跨国拍摄内幕。",
+      "cast": [
+        "热拉尔·德帕迪约（饰 乔治·丹东）",
+        "沃伊切赫·普绍尼亚克（饰 罗伯斯庇尔）"
+      ],
+      "tags": [
+        "法国大革命",
+        "雅各宾派",
+        "瓦伊达",
+        "政治史剧",
+        "历史对照"
+      ],
+      "highlights": [
+        "逐段对照 1794 年春丹东返巴黎、革命法庭公审至断头台的真实史实与戏剧压缩",
+        "揭示波兰名导瓦伊达借 1794 法国革命影射 1981 年波兰团结工会与军管危机的双重视角"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "跨国政治隐喻",
+          "title": "1981 年波兰戒严令迫使剧组移师巴黎拍摄",
+          "content": "影片改编自波兰剧作家普日贝谢夫斯卡剧本，瓦伊达原本计划在波兰拍摄，因 1981 年底波兰宣布军管戒严，法国密特朗政府出资接盘并移师巴黎；法国左翼当时还因片中对罗伯斯庇尔的批判性塑造引发激辩。"
+        },
+        {
+          "category": "表演对决",
+          "title": "德帕迪约的肉感狂放 vs. 普绍尼亚克的冷峻克制",
+          "content": "法国巨星德帕迪约与波兰影帝普绍尼亚克在语言与表演体系上形成鲜明反差，将丹东的享乐实用主义与罗伯斯庇尔的清教徒式道德恐怖具象化。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "1794年春：大革命前因与恐怖统治",
+          "spoiler": false
+        },
+        {
+          "title": "六段逐场历史对照",
+          "spoiler": true
+        },
+        {
+          "title": "核心人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "电影与史实的区别及戏外波兰背景",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "hill-203-1980",
+      "title": "二百三高地",
+      "original_title": "二百三高地 / The Battle of Port Arthur",
+      "year": 1980,
+      "country": "日本",
+      "region": "东亚 / 日本",
+      "director": "舛田利雄（导演）/ 笠原和夫（编剧）",
+      "runtime": "185 分钟",
+      "era_tag": "1904 日俄战争 · 旅顺要塞攻坚战",
+      "handbook_type": "观影伴读手册（73 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 73,
+      "word_count": 46452,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "7.9",
+        "imdb": "7.3"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/03.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/二百三高地_观影伴读手册.pdf",
+      "pdf_slug": "hill-203-1980-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_03.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "1904 年日俄战争旅顺血战：从甲午战争、三国干涉还辽到旅顺要塞的军事地理与人物剖析。",
+      "summary": "73 页伴读手册，围绕三小时战争巨制《二百三高地》，系统梳理从 1894 甲午战争、《马关条约》、俄国租借旅大到 1904 年日俄开战的东亚地缘链条，结合辽东半岛军事地理、乃木希典与儿玉源太郎人物档案及逐场对照。",
+      "cast": [
+        "仲代达矢（饰 乃木希典）",
+        "丹波哲郎（饰 儿玉源太郎）",
+        "三船敏郎（饰 明治天皇）",
+        "青井辉彦（饰 小贺武志）"
+      ],
+      "tags": [
+        "日俄战争",
+        "旅顺要塞",
+        "军事地理",
+        "东亚近代史",
+        "战争片"
+      ],
+      "highlights": [
+        "清晰还原 203 高地两座山头与旅顺军港炮击观测点的真实军事地理关系",
+        "从甲午战争一路延伸至朴茨茅斯和约与日后日本全面侵华的东亚近代史因果链"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "编剧与反战视角",
+          "title": "笠原和夫拒绝单纯歌颂“军神”，直面肉弹冲锋的残酷",
+          "content": "以《无仁义之战》闻名的编剧笠原和夫耗时数年查阅史料，既呈现了乃木希典的忠勇与战术僵化，也通过虚构的文弱教师士兵小贺武志，刻画了普通民众沦为帝国扩张炮灰的悲剧。"
+        },
+        {
+          "category": "史料细节",
+          "title": "1904 年旅顺战役与 280 毫米重炮改写战局",
+          "content": "日军为夺取可俯瞰旅顺港俄国太平洋舰队的 203 高地付出逾万伤亡，夺下高地后以 280 毫米攻城榴弹炮逐一击毁港内俄舰，直接影响了随后的对马海战与东亚格局。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "从甲午到日俄：战争的来龙去脉",
+          "spoiler": false
+        },
+        {
+          "title": "历史地理：辽东半岛与旅顺要塞",
+          "spoiler": false
+        },
+        {
+          "title": "战争经过：从开战到朴茨茅斯",
+          "spoiler": false
+        },
+        {
+          "title": "观影进度对照（按影片顺序）",
+          "spoiler": true
+        },
+        {
+          "title": "人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "战争的后果：从旅顺到“九一八”",
+          "spoiler": false
+        },
+        {
+          "title": "争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "lion-in-winter-1968",
+      "title": "冬狮",
+      "original_title": "The Lion in Winter",
+      "year": 1968,
+      "country": "英国",
+      "region": "欧洲 / 英国",
+      "director": "安东尼·哈维（Anthony Harvey）",
+      "runtime": "134 分钟",
+      "era_tag": "1183 中世纪英法 · 宫廷权谋",
+      "handbook_type": "观影伴读手册（62 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 62,
+      "word_count": 47378,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.6",
+        "imdb": "7.9"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/04.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/冬狮_观影伴读手册.pdf",
+      "pdf_slug": "lion-in-winter-1968-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_04.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "1183 年圣诞节的希农城堡：亨利二世、阿基坦的埃莉诺与三个儿子围绕英法王位的唇枪舌剑。",
+      "summary": "62 页伴读手册，详述第 41 届奥斯卡三项大奖得主《冬狮》背后的 12 世纪安茹帝国版图、英格兰国王亨利二世与法王腓力二世的权力博弈、“狮心王”理查与无地王约翰的历史原型，以及詹姆斯·戈德曼剧作台词解析。",
+      "cast": [
+        "彼得·奥图尔（饰 亨利二世）",
+        "凯瑟琳·赫本（饰 埃莉诺王后）",
+        "安东尼·霍普金斯（饰 狮心王理查）",
+        "蒂莫西·道尔顿（饰 法王腓力二世）"
+      ],
+      "tags": [
+        "中世纪欧洲史",
+        "安茹帝国",
+        "宫廷权谋",
+        "奥斯卡经典",
+        "凯瑟琳·赫本"
+      ],
+      "highlights": [
+        "厘清 1183 年英国金雀花王朝为何控制大半个法国（安茹帝国），解释英法百年恩怨的早期根源",
+        "解析凯瑟琳·赫本封后、彼得·奥图尔神级表演以及安东尼·霍普金斯与蒂莫西·道尔顿的银幕首秀"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "巨星首秀",
+          "title": "安东尼·霍普金斯与蒂莫西·道尔顿的电影处女作",
+          "content": "当时还是戏剧新人的安东尼·霍普金斯在片中饰演暴烈隐忍的“狮心王”理查，蒂莫西·道尔顿（后来的 007）饰演狡黠年轻的法国国王腓力二世，两人在两位殿堂级巨星面前毫不逊色。"
+        },
+        {
+          "category": "奥斯卡纪录",
+          "title": "凯瑟琳·赫本凭本片创纪录夺得第三座奥斯卡影后",
+          "content": "在第 41 届奥斯卡颁奖礼上，凯瑟琳·赫本与芭芭拉·史翠珊罕见打成平手并列最佳女主角；约翰·巴里融合格里高利圣咏的配乐亦斩获最佳原创配乐。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "第一章 从零开始：1183年以前的英格兰",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 历史地理：这些地方在哪里",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 时间线：1066—1223",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "第五章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 之后：真实的结局",
+          "spoiler": true
+        },
+        {
+          "title": "第七章 这部电影：制作、评价与争议",
+          "spoiler": false
+        },
+        {
+          "title": "附录 各说并列、术语、延伸与来源",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "good-bad-ugly-1966",
+      "title": "黄金三镖客",
+      "original_title": "Il buono, il brutto, il cattivo / The Good, the Bad and the Ugly",
+      "year": 1966,
+      "country": "意大利 / 西班牙 / 西德 / 美国",
+      "region": "欧洲 / 意大利",
+      "director": "赛尔乔·莱昂内（Sergio Leone）",
+      "runtime": "178 分钟（加长修复版）",
+      "era_tag": "1862 美国南北战争 · 意大利通心粉西部片",
+      "handbook_type": "电影知识手册·戏里与戏外（66 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 66,
+      "word_count": 43196,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "9.2",
+        "imdb": "8.8"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/21.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/黄金三镖客_电影知识手册.pdf",
+      "pdf_slug": "good-bad-ugly-1966-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_21.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "赛尔乔·莱昂内“镖客三部曲”终章：从 1862 年新墨西哥战役、莫里康内配乐到墓地三方对决。",
+      "summary": "66 页电影知识手册，全面梳理《黄金三镖客》涉及的 1862 年美国南北战争新墨西哥战区史实、布兰斯顿桥爆破、埃尼奥·莫里康内先作曲后拍摄的声画奇迹、宽银幕大特写剪辑，以及西班牙实景拍摄幕后。",
+      "cast": [
+        "克林特·伊斯特伍德（饰 布隆迪/好人）",
+        "埃里·瓦拉赫（饰 图科/丑人）",
+        "李·范·克里夫（饰 天使眼/坏人）"
+      ],
+      "tags": [
+        "西部片经典",
+        "莱昂内",
+        "莫里康内",
+        "美国南北战争",
+        "视听分析"
+      ],
+      "highlights": [
+        "考据 1862 年南军西进新墨西哥（西布利战役）与安德森维尔战俘营等真实南北战争历史背景",
+        "拆解影史最著名的“萨德希尔墓地三方对决”如何通过极速递进剪辑与莫里康内《黄金狂喜》推向高潮"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "先乐后拍",
+          "title": "莫里康内提前录好配乐，现场边放音乐边拍枪战",
+          "content": "莱昂内要求埃尼奥·莫里康内在开拍前就完成《The Ecstasy of Gold》等核心乐章，在西班牙片场用大喇叭播放，演员的眼神移动、拔枪节奏与摄影机推轨全部踩在音乐节拍上。"
+        },
+        {
+          "category": "片场惊险",
+          "title": "西班牙士兵误按起爆器，大桥被提前炸毁不得不重建",
+          "content": "拍摄炸毁朗斯顿大桥戏份时，协助拍摄的西班牙军官因听错对讲机口令在摄影机尚未开机时提前引爆炸药，剧组只得在西班牙军队协助下重新搭起一座木桥再炸一次。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "卷一 开场前读",
+          "spoiler": false
+        },
+        {
+          "title": "第一章 这部电影",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 戏外：意大利人拍的美国西部",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 戏里：1862年的美国西南部",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 地图",
+          "spoiler": false
+        },
+        {
+          "title": "第五章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "卷二 边看边查",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 观影进度对照",
+          "spoiler": true
+        },
+        {
+          "title": "卷三 散场后读",
+          "spoiler": true
+        },
+        {
+          "title": "第七章 结局与几种读法",
+          "spoiler": true
+        },
+        {
+          "title": "第八章 影响与流传",
+          "spoiler": false
+        },
+        {
+          "title": "第九章 和《老无所依》对照",
+          "spoiler": false
+        },
+        {
+          "title": "第十章 中国视角",
+          "spoiler": false
+        },
+        {
+          "title": "附录",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "id": "long-live-the-missus-1947",
+      "title": "太太万岁",
+      "original_title": "Long Live the Missus!",
+      "year": 1947,
+      "country": "中国",
+      "region": "东亚 / 中国",
+      "director": "桑弧（导演）/ 张爱玲（编剧）",
+      "runtime": "106 分钟",
+      "era_tag": "1947 战后上海 · 市民喜剧经典",
+      "handbook_type": "观影伴读手册（60 页）",
+      "has_spoiler_layers": true,
+      "pdf_pages": 60,
+      "word_count": 41111,
+      "watch_status": "已归档",
+      "my_rating": 0,
+      "ratings": {
+        "douban": "8.4",
+        "imdb": "7.4"
+      },
+      "markdown_path": "/home/antigravity/film-archive/uploaded_md/10.txt",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/太太万岁_观影伴读手册.pdf",
+      "pdf_slug": "long-live-the-missus-1947-handbook.pdf",
+      "extra_pdf_path": "",
+      "extra_pdf_slug": "",
+      "extra_pdf_label": "",
+      "cover_image": "/home/antigravity/film-archive/uploaded_covers/cov_10.png",
+      "accent_color": "#1C2E4A",
+      "tagline": "张爱玲写给 1947 年上海中产主妇的世态喜剧：法币通胀、金条美钞与弄堂里的日常妥协。",
+      "summary": "60 页伴读手册，还原 1947 年抗战胜利后、解放前夕上海的真实社会图景（接收大员、法币贬值、黄金风潮、弄堂家庭结构），结合“片中/史实/看点”三栏逐场对照，解析张爱玲编剧艺术与上海文华影业黄金阵容。",
+      "cast": [
+        "蒋天流（饰 陈思珍）",
+        "张伐（饰 唐志远）",
+        "上官云珠（饰 施咪咪）",
+        "石挥（饰 陈父）",
+        "韩非（饰 陈思瑞）"
+      ],
+      "tags": [
+        "张爱玲",
+        "民国电影",
+        "1947上海",
+        "市民喜剧",
+        "文华影业"
+      ],
+      "highlights": [
+        "结合 1947 年法币通胀、黄金风潮与沪上物价史料，读懂片中“借钱开行、买胸针、押金条”的真实分量",
+        "解析张爱玲如何用温和反讽与精巧谎言结构，写出上海中产主妇在父权与市井间的生存智慧"
+      ],
+      "behind_the_scenes": [
+        {
+          "category": "编剧手笔",
+          "title": "张爱玲自评“欢喜冤家式的喜剧”，却藏着最冷的苍凉",
+          "content": "《太太万岁》是张爱玲最成熟、保存最完整的电影剧本之一。她在题记中写陈思珍代表了“中国大多数的女人”，靠一次次善意小谎维系丈夫面子与大家庭体面，表面圆融、内里尽是妥协。"
+        },
+        {
+          "category": "黄金班底",
+          "title": "上海文华影业全明星：石挥、上官云珠与蒋天流",
+          "content": "导演桑弧集结了“话剧皇帝”石挥（饰演吝啬精明的陈父）、风姿绰约的上官云珠（饰演交际花施咪咪）与温婉克制的蒋天流，留下了 1940 年代中国市民喜剧的巅峰群像。"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "第一章 胜利之后、解放之前：1947年的上海",
+          "spoiler": false
+        },
+        {
+          "title": "第二章 历史地理：从首都南京到大光明门口",
+          "spoiler": false
+        },
+        {
+          "title": "第三章 时间线：1945—1955",
+          "spoiler": false
+        },
+        {
+          "title": "第四章 观影进度对照（含完整剧情）",
+          "spoiler": true
+        },
+        {
+          "title": "第五章 人物档案",
+          "spoiler": false
+        },
+        {
+          "title": "第六章 上映之后",
+          "spoiler": false
+        },
+        {
+          "title": "第七章 争议与解读",
+          "spoiler": false
+        },
+        {
+          "title": "附录 数字、术语、延伸与来源",
+          "spoiler": false
+        }
+      ]
     }
   ],
   "extended_watchlist": [
@@ -849,6 +2997,19 @@
       "linked_film_title": "何处是我朋友的家",
       "summary": "梳理伊朗“青少年智力发展中心”（Kanoon）如何在审查与战争夹缝中孕育伊朗新浪潮，以及阿巴斯如何通过《何处是我朋友的家》与《特写》建立起独特的非职业演员与元电影美学。",
       "markdown": "## 一、什么是“卡农”（Kanoon）？为何伊朗儿童片能享誉世界？\n\n1965 年成立的**伊朗青少年智力发展中心**（简称 **Kanoon**）原本是一家专注于儿童图书与艺术教育的国家文化机构。1969 年，阿巴斯·基亚罗斯塔米受邀创建该中心的电影部门：\n- 1979 年伊斯兰革命及 1980—1988 年两伊战争期间，伊朗商业电影面临严格审查与资金匮乏；\n- 相比之下，卡农体系下的“儿童与教育题材”既有稳定的公共经费支持，又享有相对宽松的创作空间。阿巴斯、纳德·纳德普尔、贾法·帕纳西等导演由此借“儿童视角”绕开宏大口号，拍出直抵人性与社会日常的作品。\n\n## 二、从《何处是我朋友的家》（1987）到《特写》（1990）的美学跃迁\n\n- **《何处是我朋友的家》的质朴伦理**：阿巴斯摒弃戏剧冲突套路，用极简任务（把错拿的作业本还给同学）串起伊朗北部乡村的地理空间与人情冷暖。非职业儿童演员的本真反应、固定长镜头与之字形山路，确立了“少即是多”的现代电影语法。\n- **《特写》对真实与虚构的彻底打通**：三年后，阿巴斯在德黑兰真实法庭与案发现场之间自由穿行，让真实当事人在镜头前重演自己的欺骗与梦想。两部作品共同回答了一个核心命题：电影并非高高在上的奇观，而是普通人在现实困境中确认自身尊严的窗口。"
+    },
+    {
+      "id": "lee-chang-dong-politics-humanism-dossier",
+      "title": "导演专题手册：李沧东的政治与人文（38 页完整 PDF）",
+      "category": "导演专题手册",
+      "date": "2026-12-14",
+      "linked_film_id": "peppermint-candy-1999",
+      "linked_film_title": "薄荷糖",
+      "pdf_path": "/home/antigravity/film-archive/uploaded_pdfs/李沧东_政治与人文_专题手册.pdf",
+      "pdf_slug": "lee-chang-dong-dossier.pdf",
+      "pdf_pages": 38,
+      "summary": "38 页、2.55 万字李沧东全景导演专题手册：从大邱小说家、四十岁转行导演、卢武铉政府文化观光部长官任期与两届保守派政府“文化界黑名单”，逐部剖析从《绿鱼》《薄荷糖》《绿洲》《密阳》《诗》《燃烧》到《可能的爱》的政治立场与人文关怀。",
+      "markdown": "## 专题手册概览（38 页 · 2.55 万字）\n\n本专题手册依据韩、英、中文一手报道、访谈与影评资料编纂，与资料库中的 **《薄荷糖》（1999）** 与 **《可能的爱》（2026）** 形成完整互文。\n\n### 核心章节目录\n- 第一章 一个人：从大邱到片场\n- 第二章 政治：公民、官员、被列名的人\n- 第三章 逐部对照\n- 第四章 人文主义：五个关键词\n- 第五章 母题与谱系\n- 第六章 争议与解读\n- 第七章 中国视角\n- 附录 附录\n\n### 核心看点\n- **从民众文学到导演**：梳理李沧东在大邱成长、中学教书、投身 1980 年代民众文学创作及四十岁转行拍片的完整轨迹；\n- **政治身份与黑名单**：详述其 2003—2004 年出任卢武铉政府文化观光部长官的政策实践，以及随后在李明博、朴槿惠政府时期两度被列入“文化界黑名单”的经过；\n- **七部长片与一部短片母题表**：横向对照《绿鱼》《薄荷糖》《绿洲》《密阳》《诗》《燃烧》《可能的爱》的共同母题与争议解读。\n\n> 点击上方按钮可直接打开或下载 **38 页高清原版专题 PDF**。"
     }
   ]
 }
